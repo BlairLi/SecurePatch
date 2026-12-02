@@ -1,0 +1,29 @@
+# Virtual environments, Python caches, and build outputs
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+build/
+dist/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local datasets and generated results
+/dataset/*
+!/dataset/.gitkeep
+/results/*
+!/results/.gitkeep
+/experiments/raw/
+*.log
