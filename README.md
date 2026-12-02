@@ -32,3 +32,8 @@ python3.12 -m venv .venv
 
 Phase 1 requires no credentials. `requirements-dev.txt` pins the resolved
 runtime and development dependencies, including platform-specific dependencies.
+
+## Security benchmark
+
+The [dataset guide](dataset/README.md) describes five synthetic cases and how to
+run their functional and security contract tests.

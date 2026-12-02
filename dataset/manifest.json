@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "cases": [
+    {
+      "id": "SP-001",
+      "metadata": "cases/SP-001/metadata.json"
+    },
+    {
+      "id": "SP-002",
+      "metadata": "cases/SP-002/metadata.json"
+    },
+    {
+      "id": "SP-003",
+      "metadata": "cases/SP-003/metadata.json"
+    },
+    {
+      "id": "SP-004",
+      "metadata": "cases/SP-004/metadata.json"
+    },
+    {
+      "id": "SP-005",
+      "metadata": "cases/SP-005/metadata.json"
+    }
+  ]
+}

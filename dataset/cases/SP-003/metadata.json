@@ -1,0 +1,6 @@
+{
+  "id": "SP-003",
+  "cwe": "CWE-79",
+  "title": "Cross-Site Scripting",
+  "difficulty": "easy"
+}

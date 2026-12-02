@@ -1,0 +1,6 @@
+{
+  "id": "SP-001",
+  "cwe": "CWE-89",
+  "title": "SQL Injection",
+  "difficulty": "easy"
+}

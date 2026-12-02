@@ -1,0 +1,6 @@
+{
+  "id": "SP-005",
+  "cwe": "CWE-502",
+  "title": "Unsafe Deserialization",
+  "difficulty": "medium"
+}

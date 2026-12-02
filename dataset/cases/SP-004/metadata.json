@@ -1,0 +1,6 @@
+{
+  "id": "SP-004",
+  "cwe": "CWE-78",
+  "title": "OS Command Injection",
+  "difficulty": "medium"
+}

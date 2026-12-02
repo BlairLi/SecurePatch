@@ -1,0 +1,6 @@
+{
+  "id": "SP-002",
+  "cwe": "CWE-22",
+  "title": "Path Traversal",
+  "difficulty": "medium"
+}

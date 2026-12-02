@@ -22,7 +22,9 @@ htmlcov/
 
 # Local datasets and generated results
 /dataset/*
-!/dataset/.gitkeep
+!/dataset/README.md
+!/dataset/manifest.json
+!/dataset/cases/
 /results/*
 !/results/.gitkeep
 /experiments/raw/
